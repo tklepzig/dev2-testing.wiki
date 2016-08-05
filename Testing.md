@@ -1,4 +1,8 @@
-Testpyramide
+**Testpyramide:**
+- Manuelle Tests
+- UI Tests, UAT
+- Integrationstests
+- Unit Tests
 
 **Unterscheidung Unit- und Integrationstests:**
 - Isoliert
