@@ -2,6 +2,8 @@
 
 "**Theories** are tests which are only true for a particular set of data."
 
+Verwendung von _Shouldly _als Assertion Bibliothek.
+
 **FizzBuzz Kata Lektionen:**
 - Logik in Tests _vermeiden_
 - Es ist nicht immer sinnvoll jede Kombination zu testen (_Kosten/Nutzen_ beachten bzw. _Perfektion vermeiden_)
