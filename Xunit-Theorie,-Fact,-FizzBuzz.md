@@ -3,7 +3,7 @@
 "**Theories** are tests which are only true for a particular set of data."
 
 **FizzBuzz Kata Lektionen:**
-- Logik in Tests vermeiden
-- Es ist nicht immer sinnvoll jede Kombination zu testen (Kosten/Nutzen)
+- Logik in Tests _vermeiden_
+- Es ist nicht immer sinnvoll jede Kombination zu testen (_Kosten/Nutzen_ bzw. _Perfektion vermeiden_)
 - Einfachheit in Tests ist wichtig
 - _Nur_ das Testen, was laut Spezifikation gegeben ist (Zahlen von 1-100)
