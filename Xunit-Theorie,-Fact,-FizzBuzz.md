@@ -6,3 +6,4 @@
 - Logik in Tests vermeiden
 - Es ist nicht immer sinnvoll jede Kombination zu testen (Kosten/Nutzen)
 - Einfachheit in Tests ist wichtig
+- _Nur_ das Testen, was laut Spezifikation gegeben ist (Zahlen von 1-100)
