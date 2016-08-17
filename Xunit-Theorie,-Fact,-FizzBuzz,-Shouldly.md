@@ -2,7 +2,7 @@
 
 "**Theories** are tests which are only true for a particular set of data."
 
-Verwendung von _Shouldly _als Assertion Bibliothek.
+Verwendung von **Shouldly** als Assertion Bibliothek.
 
 **FizzBuzz Kata Lektionen:**
 - Logik in Tests _vermeiden_
