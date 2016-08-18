@@ -11,6 +11,7 @@ Verwendung von **Shouldly** als Assertion Bibliothek.
 - _Nur_ das Testen, was laut Spezifikation gegeben ist (Zahlen von 1-100)
 
 # Fakes, Mocks, Stubs
+> from http://stackoverflow.com/questions/346372/whats-the-difference-between-faking-mocking-and-stubbing
 
 ## Fake
 Fake is just the name used for both stubs and mocks. For example when you don't care about the distinction between stubs and mocks.
@@ -20,5 +21,3 @@ A stub is a controllable replacement for an existing dependency (or collaborator
 
 ## Mock
 The main thing to remember about mocks versus stubs is that mocks are just like stubs, but you assert against the mock object, whereas you do not assert against a stub.
-
-> from http://stackoverflow.com/questions/346372/whats-the-difference-between-faking-mocking-and-stubbing
