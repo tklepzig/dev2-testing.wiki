@@ -9,3 +9,11 @@ Verwendung von **Shouldly** als Assertion Bibliothek.
 - Es ist nicht immer sinnvoll jede Kombination zu testen (_Kosten/Nutzen_ beachten bzw. _Perfektion vermeiden_)
 - Einfachheit in Tests ist wichtig
 - _Nur_ das Testen, was laut Spezifikation gegeben ist (Zahlen von 1-100)
+
+# Fakes
+
+## Stub
+A stub is a controllable replacement for an existing dependency (or collaborator) in the system. By using a stub, you can test your code without dealing with the dependency directly.
+
+## Mock
+The main thing to remember about mocks versus stubs is that mocks are just like stubs, but you assert against the mock object, whereas you do not assert against a stub.
