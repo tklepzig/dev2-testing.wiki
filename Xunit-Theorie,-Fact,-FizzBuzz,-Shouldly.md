@@ -11,6 +11,8 @@ Verwendung von **Shouldly** als Assertion Bibliothek.
 - _Nur_ das Testen, was laut Spezifikation gegeben ist (Zahlen von 1-100)
 
 # Fakes, Mocks, Stubs
+
+## Fake
 Fake is just the name used for both stubs and mocks. For example when you don't care about the distinction between stubs and mocks.
 
 ## Stub
