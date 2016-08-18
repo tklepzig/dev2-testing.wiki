@@ -20,3 +20,5 @@ A stub is a controllable replacement for an existing dependency (or collaborator
 
 ## Mock
 The main thing to remember about mocks versus stubs is that mocks are just like stubs, but you assert against the mock object, whereas you do not assert against a stub.
+
+> from http://stackoverflow.com/questions/346372/whats-the-difference-between-faking-mocking-and-stubbing
