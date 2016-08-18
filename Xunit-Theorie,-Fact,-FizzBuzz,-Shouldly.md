@@ -11,8 +11,7 @@ Verwendung von **Shouldly** als Assertion Bibliothek.
 - _Nur_ das Testen, was laut Spezifikation gegeben ist (Zahlen von 1-100)
 
 # Fakes, Mocks, Stubs
-
-## Fake is just the name used for both stubs and mocks. For example when you don't care about the distinction between stubs and mocks.
+Fake is just the name used for both stubs and mocks. For example when you don't care about the distinction between stubs and mocks.
 
 ## Stub
 A stub is a controllable replacement for an existing dependency (or collaborator) in the system. By using a stub, you can test your code without dealing with the dependency directly.
