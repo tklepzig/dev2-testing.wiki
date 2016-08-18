@@ -1,6 +1,3 @@
 Welcome to the dev2-testing wiki!
 
-
-[1. Session](https://github.com/tklepzig/dev2-testing/wiki/Testing)
-
-[2. Session](https://github.com/tklepzig/dev2-testing/wiki/Xunit-Theorie,-Fact,-FizzBuzz,-Shouldly)
+Click an item in the navigation pane on the right to see the content of each session.
