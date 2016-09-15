@@ -1,5 +1,8 @@
 ## 1. One test-class for one implementation-**class** with multiple test methods
-~~~
+- Every class of implementation which should be tested has one corresponding test class
+- This class contains multipe test methods, every method is acting and asserting for its use case
+- Sample:
+  ~~~
 public class CalculatorTests
 {
     void Divide_should_return_2_for_10_and_5()
@@ -23,7 +26,11 @@ public class CalculatorTests
 ~~~
 
 ## 2. One test-class for one implementation-**method** and input
-~~~
+- There is no exact mapping of an implementation-class to a test-class
+- Instead, the tests are organized and named like requirements
+- One test class is testing only one single method of one 
+- Sample:
+  ~~~
 public class Dividing_10_by_5_is_2
 {
     void arrange()
@@ -54,3 +61,7 @@ public class Dividing_10_by_0_throws_exception
     }
 }
 ~~~
+
+## 3. Combination of both
+- Name the test-class like a requirement, as mentioned in 2.
+- Make multiple acts and assertions (and so mutiple test methods) for different input parameters for the **one method** you want to test
