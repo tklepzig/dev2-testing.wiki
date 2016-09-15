@@ -55,7 +55,7 @@ public class Dividing_10_by_0_throws_exception
 }
 ~~~
 
-## 3. Combination of both
+## 3. Mix of both
 - Name the test-class like a requirement, as mentioned in 2.
 - Make multiple acts and assertions (and so mutiple test methods) for different input parameters for the **one method** you want to test
 
