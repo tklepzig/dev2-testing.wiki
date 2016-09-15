@@ -21,7 +21,7 @@ public class CalculatorTests
 }
 ~~~
 
-## 2. One test-class for one implementation-**method** and input
+## 2. One test-class for one implementation-**method** and its input parameters
 - There is no exact mapping of an implementation-class to a test-class
 - Instead, the tests are organized and named like requirements
 - One test class is testing only one single method of one 
