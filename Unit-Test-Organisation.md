@@ -2,7 +2,7 @@
 - Every class of implementation which should be tested has one corresponding test class
 - This class contains multipe test methods, every method is acting and asserting for its use case
 - Sample:
-  ~~~
+> ~~~
 public class CalculatorTests
 {
     void Divide_should_return_2_for_10_and_5()
@@ -30,7 +30,7 @@ public class CalculatorTests
 - Instead, the tests are organized and named like requirements
 - One test class is testing only one single method of one 
 - Sample:
-  ~~~
+> ~~~
 public class Dividing_10_by_5_is_2
 {
     void arrange()
