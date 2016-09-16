@@ -28,7 +28,7 @@ public class CalculatorTests
 - aka **Testcase class per fixture**
 
 ~~~
-public class Dividing_10_by_5_is_2
+public class When_dividing_10_by_5
 {
     void arrange()
     {
@@ -36,12 +36,12 @@ public class Dividing_10_by_5_is_2
     void act()
     {
     }
-    void assert()
+    void It_results_to_2()
     {
     }
 }
 
-public class Dividing_10_by_0_throws_exception
+public class When_dividing_10_by_0
 {
     void arrange()
     {
@@ -49,7 +49,7 @@ public class Dividing_10_by_0_throws_exception
     void act()
     {
     }
-    void assert()
+    void It_throws_an_exception()
     {
     }
 }
