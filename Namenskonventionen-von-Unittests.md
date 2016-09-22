@@ -12,7 +12,7 @@ Konvention:
 - <Classname>Tests
 - Zahlen als Ziffern, nicht als Wort
 - Reihenfolge:
-  1. ...
+  1. ... (Noch zu definieren, entweder exakter MOethodenname oder feature-basiert, s. agenda)
   2. Eingabe
   3. Erwartete Ausgabe
 - PascalCase für innherhalb Gruppe, diese wiederum trennen durch underscore
