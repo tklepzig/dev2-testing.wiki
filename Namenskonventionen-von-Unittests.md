@@ -1,7 +1,7 @@
 Ziel:
 - Einheitlichkeit von der Benamung von UnitTests (Konvention)
 - hohe Lesbarkeit (auch unabhängig des Testrunners)
-- hohe Verständlichkeit (Testintension, Eingabe, erwartete Ausgabe)
+- hohe Verständlichkeit (Testintention, Eingabe, erwartete Ausgabe)
 - auf das Wesentliche begrenzen
 
 Konvention:
@@ -14,5 +14,6 @@ Konvention:
 public interface ICalculator
 {
   int Add(int a, int b);
+  uint Sub(int a, int b);
 }
 
