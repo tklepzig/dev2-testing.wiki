@@ -9,11 +9,33 @@ Konvention:
 - einfache Kommentare für AAA-Pattern (optional)
 - Vermeiden von der Verwendung von SUT Variable
 - fachliche Benamung von Variablen (orderService statt SUT)
-
+- <Classname>Tests
+- Zahlen als Ziffern, nicht als Wort
+- Reihenfolge:
+  1. ...
+  2. Eingabe
+  3. Erwartete Ausgabe
+- PascalCase für innherhalb Gruppe, diese wiederum trennen durch underscore
+  - PascalCase_PascalCase_PascalCase
+- Keine Verben wie Should, When, Given, Then, etc.
 ~~~
 public interface ICalculator
 {
-  int Add(int a, int b);
-  uint Sub(int a, int b);
+  int SuperAdd(int a, int b);
+  uint SuperSub(int a, int b);
 }
+~~~
+
+~~~
+public class CalculatorTests
+{
+JH: SuperAdd_5And5_Return10
+CG: SuperAdd_5And5_Return10
+DK: SuperAdd_5And5_Return10
+
+<->
+
+AT: Add_5And5_Return10
+AM: Add_5And5_Return10
+TK: Add_5And5_Return10
 
