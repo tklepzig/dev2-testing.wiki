@@ -10,4 +10,9 @@ Konvention:
 - Vermeiden von der Verwendung von SUT Variable
 - fachliche Benamung von Variablen (orderService statt SUT)
 
-~~~ 
+~~~
+public interface ICalculator
+{
+  int Add(int a, int b);
+}
+
