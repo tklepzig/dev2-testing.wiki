@@ -1,0 +1,13 @@
+Ziel:
+- Einheitlichkeit von der Benamung von UnitTests (Konvention)
+- hohe Lesbarkeit (auch unabhängig des Testrunners)
+- hohe Verständlichkeit (Testintension, Eingabe, erwartete Ausgabe)
+- auf das Wesentliche begrenzen
+
+Konvention:
+- keine Verwendung von Regions
+- einfache Kommentare für AAA-Pattern (optional)
+- Vermeiden von der Verwendung von SUT Variable
+- fachliche Benamung von Variablen (orderService statt SUT)
+
+~~~ 
