@@ -1,3 +1,4 @@
-Welcome to the dev2-testing wiki!
+## Grundlagen:
 
-Click an item in the navigation pane on the right to see the content of each session.
+## Team-Standards:
+* [Tool, Namenskonventionen](https://github.com/tklepzig/dev2-testing/wiki/Standards:-Tooling,-Namenskonventionen-(Unittests))
