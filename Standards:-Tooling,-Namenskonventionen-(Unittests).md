@@ -19,7 +19,7 @@ Konvention:
   1. ... (Noch zu definieren, entweder exakter MOethodenname oder feature-basiert, s. agenda)
   2. Eingabe
   3. Erwartete Ausgabe
-- PascalCase für innherhalb Gruppe, diese wiederum trennen durch underscore
+- PascalCase für innerhalb Gruppe, diese wiederum trennen durch underscore
   - PascalCase_PascalCase_PascalCase
 - Keine Verben wie Should, When, Given, Then, etc.
 ~~~
