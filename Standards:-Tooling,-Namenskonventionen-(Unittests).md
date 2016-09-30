@@ -13,7 +13,7 @@ Konvention:
 - einfache Kommentare für AAA-Pattern (optional)
 - Vermeiden von der Verwendung von SUT Variable
 - fachliche Benamung von Variablen (orderService statt SUT)
-- <Classname>Tests
+- `<Classname>Tests`
 - Zahlen als Ziffern, nicht als Wort
 - Reihenfolge:
   1. ... (Noch zu definieren, entweder exakter MOethodenname oder feature-basiert, s. agenda)
