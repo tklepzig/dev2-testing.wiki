@@ -15,13 +15,12 @@ Konvention:
 - fachliche Benamung von Variablen (orderService statt SUT)
 - `<Classname>Tests`
 - Zahlen als Ziffern, nicht als Wort
-- Reihenfolge:
-  1. ... (Noch zu definieren, entweder exakter MOethodenname oder feature-basiert, s. agenda)
-  2. Eingabe
-  3. Erwartete Ausgabe
 - PascalCase für innerhalb Gruppe, diese wiederum trennen durch underscore
   - PascalCase_PascalCase_PascalCase
 - Keine Verben wie Should, When, Given, Then, etc.
+- Bei Theory Namen allgemeiner, da Input und Output in Theory definiert sind
+- Bei Fact Namen spezifischer mit Angabe von Input und erwartetem Output
+
 ~~~
 public interface ICalculator
 {
@@ -48,6 +47,7 @@ TK: Add_5And5_Return10
 # Namen
 
 ## Theories
+
 - NonLeapYearsShouldBeCorrectlyIdentified
 - LeapYearsShouldBeCorrectlyIdentified
 - IsLeapYear_ReturnTrue
@@ -55,7 +55,13 @@ TK: Add_5And5_Return10
 
 ## Facts
 
+- Reihenfolge:
+  - Name der zu testenden Methode
+  - Erwartete Eingabe/zu testendes Verhalten
+  - Erwartete Ausgabe/Verhalten
+
 - The_year_2000_should_be_a_leap_year
 - Check_Year1900_IsNoLeapYear
 - IsLeapYear_4_ReturnTrue
 - IsLeapYear_400_ReturnFalse
+
