@@ -42,3 +42,16 @@ DK: SuperAdd_5And5_Return10
 AT: Add_5And5_Return10
 AM: Add_5And5_Return10
 TK: Add_5And5_Return10
+
+
+
+# Namen
+
+## Theories
+- NonLeapYearsShouldBeCorrectlyIdentified
+- LeapYearsShouldBeCorrectlyIdentified
+
+# Facts
+
+- The_year_2000_should_be_a_leap_year
+- Check_Year1900_IsNoLeapYear
