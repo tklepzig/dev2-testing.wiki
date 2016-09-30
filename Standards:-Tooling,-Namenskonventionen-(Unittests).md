@@ -55,8 +55,7 @@ TK: Add_5And5_Return10
 
 ## Facts
 
-- Reihenfolge:
-  - Name der zu testenden Methode
+- Sprechender Satz mit folgenden Inhalten:
   - Erwartete Eingabe/zu testendes Verhalten
   - Erwartete Ausgabe/Verhalten
 
