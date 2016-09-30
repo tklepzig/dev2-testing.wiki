@@ -50,8 +50,12 @@ TK: Add_5And5_Return10
 ## Theories
 - NonLeapYearsShouldBeCorrectlyIdentified
 - LeapYearsShouldBeCorrectlyIdentified
+- IsLeapYear_ReturnTrue
+- IsLeapYear_ReturnFalse
 
 ## Facts
 
 - The_year_2000_should_be_a_leap_year
 - Check_Year1900_IsNoLeapYear
+- IsLeapYear_4_ReturnTrue
+- IsLeapYear_400_ReturnFalse
