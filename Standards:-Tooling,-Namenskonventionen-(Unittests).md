@@ -53,11 +53,11 @@ TK: Add_5And5_Return10
 - IsLeapYear_ReturnTrue
 - IsLeapYear_ReturnFalse
 
-## Facts
-
 - Sprechender Satz mit folgenden Inhalten:
   - Erwartete Eingabe/zu testendes Verhalten
   - Erwartete Ausgabe/Verhalten
+  - Keine Implementierungsdetails (Vorsicht vor Über-Sepzifikation)
+  - Test-Intention ist gut erkennbar
 
 - The_year_2000_should_be_a_leap_year
 - Check_Year1900_IsNoLeapYear
