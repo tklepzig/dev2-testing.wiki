@@ -21,3 +21,4 @@ Konvention:
   - Keine Implementierungsdetails (Vorsicht vor Über-Sepzifikation)
   - Test-Intention ist gut erkennbar
   - Bei Theory sind die ersten beiden Punkte (Input & Output) bereits durch das Attribut definiert
+  - Wort-Trennung mit Unterstrichen außer bei Eigennamen (Funktionen, etc.), die bereits in PascalCase geschrieben sind
